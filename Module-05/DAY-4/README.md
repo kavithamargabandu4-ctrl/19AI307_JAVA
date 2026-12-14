@@ -26,7 +26,35 @@ RegisterNumber:
 
 ## Sourcecode.java:
 
+class Subject {
+    String subject1, subject2, subject3, subject4;
 
+    void dispSub(String s1, String s2, String s3, String s4) {
+        subject1 = s1;
+        subject2 = s2;
+        subject3 = s3;
+        subject4 = s4;
+        System.out.println(subject1 + " " + subject2 + " " + subject3 + " " + subject4);
+    }
+}
+
+class Student {
+    int Stu_Id;
+    Subject sub = new Subject();
+
+    void disp(int id, String s1, String s2, String s3, String s4) {
+        Stu_Id = id;
+        System.out.println(Stu_Id);
+        sub.dispSub(s1, s2, s3, s4);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Student st = new Student();
+        st.disp(101, "Java", "DS", "TOC", "CG");
+    }
+}
 
 
 
@@ -34,6 +62,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="459" height="275" alt="438025781-70c0a76a-f3e3-49f4-9590-84e1f38706ef" src="https://github.com/user-attachments/assets/a09b0a0c-9a84-4aea-8839-585d6b170088" />
 
 
 ## RESULT:
