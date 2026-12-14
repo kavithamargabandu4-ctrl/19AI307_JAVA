@@ -17,23 +17,28 @@ To create a class named 'Student' with String variable 'name' and String variabl
 
 
 ## PROGRAM:
- ```
-/*
-Program to implement a class & objects using Java
-Developed by: 
-RegisterNumber:  
-*/
-```
+class Student
+{
+    String name;
+    String address;
+}
+public class Main
+{
+    public static void main(String[] args)
+   {
+        Student obj= new Student();        
+        obj.name="John";
+        obj.address="Chennai";
+        System.out.println(obj.name+" "+obj.address);
+    }
+}
 
-## Sourcecode.java:
+##OUTPUT:
+
+<img width="495" height="206" alt="438633115-4eeffebe-7759-467e-bf87-ccd21a978cdf" src="https://github.com/user-attachments/assets/7b1750e4-a1de-4d18-907c-66aa90b2cf7d" />
 
 
 
-
-
-
-
-## OUTPUT:
 
 
 
