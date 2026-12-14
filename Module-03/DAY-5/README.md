@@ -24,6 +24,17 @@ RegisterNumber:
 ## Sourcecode.java:
 
 
+import java.util.*;
+public class Main
+{
+    public static void main(String[]args)
+  {
+        Scanner scan = new Scanner(System.in);
+        String name = scan.nextLine();
+        StringTokenizer st = new StringTokenizer(name);
+        System.out.println("Total number of Tokens: "+st.countTokens());
+   }
+}
 
 
 
@@ -31,6 +42,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="881" height="346" alt="437526667-d9e530aa-7f1f-4ce1-9845-c4a69c78b3d1" src="https://github.com/user-attachments/assets/1518ff52-1baa-4e76-bc1f-6d52bfafd4a5" />
 
 
 ## RESULT:
