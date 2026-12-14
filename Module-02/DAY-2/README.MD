@@ -34,6 +34,19 @@ RegisterNumber:
 ## Sourcecode.java:
 
 
+public class A
+{ 
+    private void display() 
+    { 
+        int a=8,b=9;
+        System.out.println(a+b); 
+    }
+    public static void main(String args[])
+    {
+        A obj= new A();
+        obj.display();
+    }
+}
 
 
 
@@ -41,7 +54,9 @@ RegisterNumber:
 
 ## OUTPUT:
 
+Expected    Got 
 
+17          17
 
 ## RESULT:
 Thus the java program to display the addition number using private modifiers only was executed successfully.
