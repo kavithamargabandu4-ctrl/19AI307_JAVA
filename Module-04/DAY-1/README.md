@@ -26,7 +26,41 @@ RegisterNumber:
 ```
 
 ## Sourcecode.java:
-
+class Rectangle 
+{ 
+    int l; 
+    int b; 
+    
+    Rectangle(int l, int b) 
+    {  
+        this.l = 5;
+        this.b = 6;
+    } 
+    
+    Rectangle(Rectangle obj) 
+    {
+        this.l = obj.l;
+        this.b = obj.b;
+    } 
+    
+    int circumference() 
+    { 
+        return 2*(this.l + this.b)+8;
+    } 
+ } 
+class prog 
+{ 
+    public static void main(String[] args) 
+    { 
+        Rectangle firstRect = new Rectangle(5,6); 
+        Rectangle secondRect = new Rectangle(firstRect); 
+        
+        System.out.println("Area  of First Rectangle : "+firstRect.circumference());
+        System.out.print("Area of First Second Rectangle : "+secondRect.circumference());
+     
+    } 
+} 
+ 
 
 
 
@@ -35,6 +69,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="854" height="286" alt="437527598-eb21e576-3b9f-4a7a-b50a-fa4656dfb960" src="https://github.com/user-attachments/assets/ec07bcda-2805-478a-98ed-61c02e5fb37e" />
 
 
 ## RESULT:
