@@ -31,7 +31,22 @@ RegisterNumber:
 
 ## Sourcecode.java:
 
-
+import java.util.*;
+public class Area {
+        double calculateArea()
+    {
+        double radius,cirarea;
+        Scanner sc=new Scanner(System.in);
+        radius=sc.nextDouble();
+        cirarea=3.14*radius*radius;
+        return cirarea;
+    }
+        public static void main(String[] args) {
+       Area obj=new Area();
+       double area=obj.calculateArea();
+       System.out.println("Area of Circle is "+area);
+    }
+}
 
 
 
@@ -39,6 +54,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="667" height="269" alt="438649784-ed252e49-6612-47ca-b513-113432021f3c" src="https://github.com/user-attachments/assets/5fff3f34-4fcf-4258-91e0-87ec60298852" />
 
 
 ## RESULT:
