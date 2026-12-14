@@ -31,12 +31,26 @@ RegisterNumber:
 
 
 
+import java.util.Scanner;
+public class Main{
+public static void main (String[] args){
+int num=7;
+find_Oddeven(num);
+}
 
+static void find_Oddeven(int num){
+  if(num%2==0) 
+      System.out.println(num+" is even"); 
+  else 
+      System.out.println(num+" is odd");
+ }
+}
 
 
 
 ## OUTPUT:
 
+<img width="388" height="183" alt="438653496-8f7cdb15-9d19-4cc3-8d20-2c0a25af9899" src="https://github.com/user-attachments/assets/c054a85d-77fe-4133-901c-305d0d36b3f9" />
 
 
 ## RESULT:
