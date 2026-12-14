@@ -27,12 +27,46 @@ RegisterNumber:
 ## Sourcecode.java:
 
 
+class Gadgets {
+
+  //Write Your code Here
+  void display()
+  {
+      System.out.println("I am a Gadget");
+  }
+}
+
+class Parrot extends Gadgets {
+
+//Write Your code Here  
+void display()
+{
+    System.out.println("I am a Laptop");
+}
+void print()
+{
+    super.display();
+}
+  
+}
+
+public class Main {
+  public static void main(String[] args) {
+      
+      //Write Your code Here
+      Parrot obj=new Parrot();
+      obj.display();
+      obj.print();
+  }
+}
+
 
 
 
 
 
 ## OUTPUT:
+<img width="410" height="280" alt="437531173-240c300f-e074-4f6e-ba85-ca586e2ca81c" src="https://github.com/user-attachments/assets/492d6b51-fa87-41b3-9e2a-03f7c2373a49" />
 
 
 
