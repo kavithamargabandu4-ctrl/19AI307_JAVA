@@ -29,6 +29,23 @@ RegisterNumber:
 ## Sourcecode.java:
 
 
+import java.util.Scanner;
+
+public class CubeCalculator {
+
+    public static int calculateCube(int number) {
+        return number * number * number;
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int inputNumber = scanner.nextInt();
+        int cube = calculateCube(inputNumber);
+        System.out.println("Cube is: " + cube);
+
+        scanner.close();
+    }
+}
 
 
 
@@ -36,6 +53,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="386" height="234" alt="439804477-4756def7-b7e2-42ec-acf4-fde55b23fcf0" src="https://github.com/user-attachments/assets/2b3dbd8e-9e48-4fa9-944b-7aa122f26fce" />
 
 
 ## RESULT:
