@@ -25,7 +25,21 @@ RegisterNumber:
 
 ## Sourcecode.java:
 
+import java.util.Scanner;
+public class Main {
+	public static void main(String[] args)
+	{
+    	// Here str is a string object
+   	Scanner sc = new Scanner(System.in);  // Create a Scanner object
+   	String str = sc.nextLine();
 
+ 
+    	System.out.println(
+        	"The size of "
+        	+ "the String is "
+        	+ str.length());
+	}
+}
 
 
 
@@ -33,6 +47,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="726" height="282" alt="437518982-4182d974-4794-4220-94a1-2db096882f0b" src="https://github.com/user-attachments/assets/b4cb9cdd-d813-40e8-b347-2d07afe74fe6" />
 
 
 ## RESULT:
