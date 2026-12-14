@@ -29,12 +29,28 @@ RegisterNumber:
 ## Sourcecode.java:
 
 
-
-
-
-
+import java.util.*;
+public class GFG {
+	public static void main(String[] args)
+	{
+	    Scanner sc=new Scanner(System.in);
+		String str = sc.nextLine();
+		String[] split = str.split(" ");
+		for (int i = 0; i < split.length; i++)
+			System.out.println(split[i]);
+	}
+}
 
 ## OUTPUT:
+
+
+<img width="716" height="532" alt="437523706-75834d6e-4726-4fab-a784-700c00296ddc" src="https://github.com/user-attachments/assets/1780f738-c9e0-4d0b-928d-1f0ffc1163a6" />
+
+
+
+
+
+
 
 
 
